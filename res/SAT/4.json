@@ -1,0 +1,38 @@
+{
+    "z3_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "z3_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "z3_opt_symbreak_pairwise": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "z3_dec": {
+        "time": 300,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "z3_dec_symbreak": {
+        "time": 300,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "z3_dec_symbreak_pairwise": {
+        "time": 300,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    }
+}

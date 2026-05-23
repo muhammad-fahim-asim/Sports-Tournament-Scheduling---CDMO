@@ -1,0 +1,104 @@
+{
+    "gecode_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "gecode_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "gecode_opt_symbreak_domwdeg_search": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "gecode_dec": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "gecode_dec_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "gecode_dec_symbreak_no_implied": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "chuffed_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "chuffed_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "chuffed_dec": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "chuffed_dec_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "chuffed_dec_symbreak_no_implied": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_opt_symbreak_domwdeg_search": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_dec": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_dec_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cp-sat_dec_symbreak_no_implied": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    }
+}

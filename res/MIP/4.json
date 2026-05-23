@@ -1,0 +1,62 @@
+{
+    "highs_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "highs_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "highs_dec": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "highs_dec_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "highs_dec_symbreak_no_implied": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cbc_opt": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cbc_opt_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cbc_dec": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cbc_dec_symbreak": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    },
+    "cbc_dec_symbreak_no_implied": {
+        "time": 0,
+        "optimal": true,
+        "obj": "None",
+        "sol": []
+    }
+}
